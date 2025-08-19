@@ -1,0 +1,7 @@
+C:\Users\ALUMNO\source\repos\ejemplo hub\ejemplo hub\bin\Debug\ejemplo hub.exe.config
+C:\Users\ALUMNO\source\repos\ejemplo hub\ejemplo hub\bin\Debug\ejemplo hub.exe
+C:\Users\ALUMNO\source\repos\ejemplo hub\ejemplo hub\bin\Debug\ejemplo hub.pdb
+C:\Users\ALUMNO\source\repos\ejemplo hub\ejemplo hub\obj\Debug\ejemplo hub.csproj.AssemblyReference.cache
+C:\Users\ALUMNO\source\repos\ejemplo hub\ejemplo hub\obj\Debug\ejemplo hub.csproj.CoreCompileInputs.cache
+C:\Users\ALUMNO\source\repos\ejemplo hub\ejemplo hub\obj\Debug\ejemplo hub.exe
+C:\Users\ALUMNO\source\repos\ejemplo hub\ejemplo hub\obj\Debug\ejemplo hub.pdb
